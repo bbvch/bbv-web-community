@@ -59,10 +59,10 @@ built deck at `/slides/`, because it lands in `public/`.
 ## Status
 
 - [x] Material drafted
-- [ ] Experiment executed (see `docs/content/docs/session/the-experiment.md`)
+- [x] Experiment executed (see `docs/content/docs/session/the-experiment.md`)
 - [ ] Results recorded (copy the results template to
       `docs/content/docs/experiment/results.md`)
-- [ ] Session held
+- [x] Session held
 
 ## Conventions
 

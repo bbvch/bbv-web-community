@@ -168,7 +168,7 @@ Ein Skill ist ein Ordner mit einer `SKILL.md`, die der Agent bei Bedarf lädt.
     <p>Give the agent eyes and a checklist.</p>
     <ul>
       <li>Playwright screenshots</li>
-      <li>axe-core, Lighthouse</li>
+      <li>axe, Lighthouse (automated a11y)</li>
       <li>Keyboard and screen reader</li>
       <li>Five users</li>
     </ul>
@@ -182,7 +182,7 @@ Drei Spalten, jeweils etwa 30 Sekunden. Nur das Wichtigste.
 
 - **Figma:** Quelle der Wahrheit, wenn der Kunde Designer:innen hat. Variablen sind Design-Tokens. Dev Mode und MCP-Server geben Agenten echten Designkontext. Eine polierte Figma-Datei ist kein Beweis für gute UX.
 - **Bibliotheken:** der grösste Qualitätshebel ohne Designer:in. shadcn/ui, Radix, React Aria. Material, Carbon, Fluent. GOV.UK für Formulare.
-- **Verifikation:** dem Agenten Augen und eine Checkliste geben. Playwright-Screenshots, axe-core, Lighthouse, Tastatur und Screenreader, fünf Nutzer:innen.
+- **Verifikation:** dem Agenten Augen und eine Checkliste geben. Playwright-Screenshots, axe-core, Lighthouse, Tastatur und Screenreader, fünf Nutzer:innen. axe und Lighthouse (dessen Accessibility-Score auf axe-Regeln beruht) automatisieren die Accessibility-Prüfung, finden aber nur einen Teil der Probleme.
 - Fakten vor der Session prüfen: Die Verfügbarkeit von Figma MCP hängt von Plan und Seat-Typ ab, und das DESIGN.md-Format ist noch alpha.
 - Überleitung: «Jetzt schauen wir, ob Spec und Skill wirklich etwas ändern.»
 -->

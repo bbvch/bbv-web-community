@@ -1,6 +1,6 @@
 ---
 title: 'Types of web applications and their UX needs'
-description: 'Eleven kinds of web application and what each needs from UX.'
+description: 'Twelve kinds of web application and what each needs from UX.'
 sidebar:
   label: '02 Application types'
   order: 2
@@ -9,6 +9,8 @@ sidebar:
 **Goal of this section (15 min):** show that "web application" is not one thing.
 The right UX priorities, patterns and risks depend heavily on the type. A design
 that is right for a marketing page is wrong for a control-room HMI.
+Accessibility is the exception: it applies to every type (see
+[below](#accessibility-applies-to-every-type)).
 
 Each type has the same structure so they can be compared quickly:
 
@@ -19,24 +21,52 @@ Each type has the same structure so they can be compared quickly:
 - **AI angle**: where AI helps and where it hurts
 - **Without a UX specialist**: the minimum we should do
 
-> The first five types come from our initial list. Types 6 to 11 are additions
+> The first five types come from our initial list. Types 6 to 12 are additions
 > to discuss.
 
 ## Overview
 
-| #   | Type                                    | Dominant concern                  | User expertise  | Session length | Cost of error    |
-| --- | --------------------------------------- | --------------------------------- | --------------- | -------------- | ---------------- |
-| 1   | Product / landing pages                 | Speed, clarity, conversion        | None (visitors) | Seconds        | Low              |
-| 2   | Data dashboards                         | Information design, filtering     | Medium to high  | Minutes, daily | Medium           |
-| 3   | Line-of-business (LOB) apps             | Workflow efficiency               | High (trained)  | Hours, daily   | Medium to high   |
-| 4   | E-commerce                              | Trust, conversion, checkout       | None            | Minutes        | Revenue          |
-| 5   | HMIs (industrial, medical)              | Clarity, safety, accessibility    | Trained         | Continuous     | High to critical |
-| 6   | Customer portals / self-service         | Task completion, trust            | Low to medium   | Minutes, rare  | Medium           |
-| 7   | Forms-heavy / public-sector services    | Accessibility, plain language     | None, broad     | Minutes, rare  | Legal            |
-| 8   | AI-native apps (chat, copilots, agents) | Trust, control, transparency      | Varies          | Varies         | Varies           |
-| 9   | Internal admin / back-office tools      | Speed to build, clarity           | Medium          | Daily          | Medium           |
-| 10  | Content and marketing sites             | Readability, SEO, brand           | None            | Seconds        | Low              |
-| 11  | Collaborative / real-time tools         | Presence, sync, conflict handling | Medium          | Hours          | Medium           |
+| #   | Type                                           | Dominant concern                        | User expertise  | Session length | Cost of error    |
+| --- | ---------------------------------------------- | --------------------------------------- | --------------- | -------------- | ---------------- |
+| 1   | Product / landing pages                        | Speed, clarity, conversion              | None (visitors) | Seconds        | Low              |
+| 2   | Data dashboards                                | Information design, filtering           | Medium to high  | Minutes, daily | Medium           |
+| 3   | Line-of-business (LOB) apps                    | Workflow efficiency                     | High (trained)  | Hours, daily   | Medium to high   |
+| 4   | E-commerce                                     | Trust, conversion, checkout             | None            | Minutes        | Revenue          |
+| 5   | HMIs / kiosk mode (industrial, medical)        | Clarity, safety, accessibility          | Trained         | Continuous     | High to critical |
+| 6   | Customer portals / self-service                | Task completion, trust                  | Low to medium   | Minutes, rare  | Medium           |
+| 7   | Forms-heavy / public-sector services           | Accessibility, plain language           | None, broad     | Minutes, rare  | Legal            |
+| 8   | AI-native apps (chat, copilots, agents)        | Trust, control, transparency            | Varies          | Varies         | Varies           |
+| 9   | Internal admin / back-office tools             | Speed to build, clarity                 | Medium          | Daily          | Medium           |
+| 10  | Content and marketing sites                    | Readability, SEO, brand                 | None            | Seconds        | Low              |
+| 11  | Collaborative / real-time tools                | Presence, sync, conflict handling       | Medium          | Hours          | Medium           |
+| 12  | Web-based mobile apps (PWA, hybrid, mobile UI) | Touch ergonomics, offline, platform fit | Varies          | Minutes, often | Low to high      |
+
+## Accessibility applies to every type
+
+Accessibility is not a property of one type. It is a baseline for all of them,
+and it carries the most weight where the audience is unknown and the app is
+**public-facing**: landing pages, e-commerce, customer portals, public-sector
+services, content sites and mobile apps from public stores. Users there can't be
+trained or selected, and legal obligations are most likely (in Switzerland the
+Disability Equality Act, BehiG, for public-sector services, in the EU the
+European Accessibility Act for many consumer services; verify the exact
+obligations per customer).
+
+Internal and expert tools are not exempt. Colleagues have disabilities too,
+temporary limits (a broken arm, glare, a noisy hall) are common, and keyboard
+and contrast quality helps trained users work faster.
+
+The minimum for every type:
+
+- Semantic HTML and a working keyboard path for the main task
+- Sufficient contrast, and colour never the only signal
+- Labels, error messages and focus handling in forms
+- Text that scales and layouts that reflow (zoom, 360 px)
+- Automated checks (axe, Lighthouse) plus a manual keyboard and screen-reader
+  pass. Automated tools find only part of the issues, see
+  [tooling](../tooling/#7-verification-tools)
+
+Each type below lists what is specific to it.
 
 ---
 
@@ -51,6 +81,8 @@ contact).
 - One clear message and one primary call to action per viewport
 - Mobile-first layouts and legible type at all sizes
 - Trust signals (references, pricing clarity, contact)
+- Accessibility: public-facing, so contrast, alt text, focus states, no
+  motion-only content, reduced-motion support
 
 **Typical patterns:** hero with a proof point, sectioned scroll, sticky CTA,
 progressive image loading, minimal JS.
@@ -81,6 +113,8 @@ drill into why.
 - Handling of loading, stale, empty, partial and error data
 - Density controls: dashboards are used daily by trained users and benefit from
   density
+- Accessibility: charts need a text or table alternative, status needs more than
+  colour, tables need proper headers
 
 **Typical patterns:** KPI strip, status table with sparklines, map or topology
 view, global time-range and filter bar, detail drawers, alert list.
@@ -112,6 +146,8 @@ claims, planning, maintenance, case handling).
 - Data entry quality: validation, inline help, error recovery
 - Consistency across many screens
 - Permissions and role-specific views
+- Accessibility: full keyboard operation of grids and dialogs (also the
+  efficiency feature), visible focus, accessible names on icon buttons
 
 **Typical patterns:** master-detail, multi-step wizards (only when truly
 sequential), editable data grids, status pipelines, audit trails, saved filters.
@@ -163,7 +199,13 @@ purchase on a phone with a real card.
 
 ---
 
-## 5. HMIs (industrial and medical touch interfaces)
+## 5. HMIs and kiosk mode (industrial and medical touch interfaces)
+
+"HMI" (human-machine interface) is often called **kiosk mode** in web projects:
+a web app that runs full screen on a dedicated device (panel, terminal, medical
+cart) and does one job, without browser chrome, address bar or tabs. We use both
+terms for the same type. Public self-service terminals (ticketing, check-in) are
+a close relative with the same constraints, plus an unknown audience.
 
 **Primary job:** operate a machine or device safely and efficiently, often under
 stress, with gloves, in poor light, or while distracted.
@@ -177,9 +219,14 @@ stress, with gloves, in poor light, or while distracted.
   accidental input
 - Colour is never the only signal (colour-vision deficiency, glare, monochrome
   displays)
+- Accessibility without a keyboard or screen reader at hand: reachable controls
+  for wheelchair users and short or tall users, readable type, audio or haptic
+  feedback where it fits. Public kiosks must also work without sight or fine
+  motor control
 - Predictable behaviour and consistent location of critical controls
 - Operation in context: offline-capable, low-latency, fixed screen sizes, kiosk
-  mode
+  mode (no browser chrome, so no back button, no reload, and every screen needs
+  an obvious way home or out)
 - Regulatory context: IEC 62366-1 for medical devices, ISA-101 for
   process-industry HMIs, ISO 9241 series generally
 
@@ -209,7 +256,9 @@ applicable.
 support (check an invoice, change a contract, track a claim).
 
 **UX priorities:** clear status and next step, plain language, authentication
-that doesn't block users, mobile-friendly, support fallback.
+that doesn't block users, mobile-friendly, support fallback. Accessibility,
+including the login (no cognitive-test CAPTCHAs, password managers allowed,
+accessible one-time-code entry).
 
 **Typical patterns:** status timelines, document lists, guided tasks,
 notification preferences.
@@ -264,6 +313,8 @@ and screen reader.
 - Graceful failure and clear feedback loops
 - Latency handling: streaming, progress, partial results
 - A chat box is not always the right interface
+- Accessibility: streamed output must be announced to screen readers without
+  flooding them, and the chat must work by keyboard
 
 **Typical patterns:** inline suggestions with accept/reject, citations, activity
 logs, permission prompts for agent actions, structured output instead of free
@@ -287,7 +338,8 @@ and test how the system behaves when it is wrong.
 as a by-product of a project.
 
 **UX priorities:** speed to build, consistency, clarity of destructive actions,
-role-based access.
+role-based access. Accessibility mostly comes for free from the component
+library, as long as it isn't overridden.
 
 **Typical patterns:** data tables, filters, forms, bulk actions. Libraries such
 as shadcn/ui, Material UI, or Ant Design are a good fit.
@@ -308,7 +360,8 @@ component library with a short spec.
 
 **UX priorities:** readability (line length, contrast, type scale), information
 architecture, search-engine optimisation, performance, editor experience (the
-CMS is a UX too).
+CMS is a UX too), accessibility (heading structure, alt text, link text,
+captions and transcripts for media).
 
 **Failure modes:** unreadable text over images, navigation that mirrors the org
 chart, sites that nobody can edit.
@@ -327,7 +380,8 @@ write for scanning.
 planning).
 
 **UX priorities:** presence and awareness, conflict handling, offline and sync
-state, undo history, notifications without noise.
+state, undo history, notifications without noise, accessibility (live updates
+announced politely, no drag-and-drop as the only way to move things).
 
 **Failure modes:** silent overwrites, unclear sync state, noisy notifications.
 
@@ -336,6 +390,57 @@ questions of attribution and undo.
 
 **Without a UX specialist:** make state visible (saved, saving, offline,
 conflict) and make everything undoable.
+
+---
+
+## 12. Web-based mobile apps
+
+Apps built with web technology that people use on a phone or tablet: a mobile
+web app in the browser, an installable **PWA** (progressive web app), or a
+**hybrid app** (a web app in a native shell, for example with Capacitor or
+Cordova, shipped through the app stores). Fully native or cross-platform
+frameworks with native widgets (Swift, Kotlin, React Native, Flutter) are not in
+scope here, but the UX priorities are the same.
+
+**Primary job:** get a task done on the go, often one-handed, in short sessions,
+with an unreliable connection.
+
+**UX priorities**
+
+- Touch ergonomics: thumb-reachable primary actions, large targets (WCAG 2.2
+  sets 24×24 CSS px as a floor, platform guidelines suggest 44 to 48 px), no
+  hover-only interactions
+- Feeling at home on the platform: back gesture and navigation, safe areas
+  (notch, home indicator), on-screen keyboard that doesn't cover the field,
+  platform conventions (Apple HIG, Material Design)
+- Offline and flaky networks: visible sync state, queued actions, sensible
+  cached content
+- Performance on a mid-range phone, including start-up time
+- Permissions (camera, location, notifications) asked in context, not at launch
+- Accessibility with the platform tools: VoiceOver and TalkBack, system text
+  size, portrait and landscape, reduced motion. WCAG 2.2 applies to mobile web
+  and hybrid apps, and the W3C publishes guidance for mobile
+
+**Typical patterns:** bottom navigation or tab bar, pull-to-refresh, bottom
+sheets, skeleton and offline states, install prompt shown at a good moment, app
+shell with service worker.
+
+**Failure modes:** a shrunken desktop layout, `100vh` layouts that jump with the
+browser bars, fixed headers and footers that eat the screen when the keyboard is
+open, hover menus, no offline or error state, permission prompts on first start,
+a web view that behaves differently from the platform (scrolling, text
+selection, back button), pinch-zoom disabled.
+
+**AI angle:** AI generates responsive web pages, not apps that feel native. Tell
+it the target platforms, the navigation model and the offline behaviour
+explicitly, and check the result on a real device, not only in a resized desktop
+browser.
+
+**Without a UX specialist:** test on one real iPhone and one mid-range Android
+phone, follow the platform guidelines for navigation and touch targets, design
+the offline and error states, and run Lighthouse and a screen-reader pass
+(VoiceOver, TalkBack) on the main task. If store review, payments or regulated
+data are involved, check the platform rules early.
 
 ---
 
@@ -349,7 +454,10 @@ conflict) and make everything undoable.
    medical devices need formal processes, landing pages can be iterated quickly.
 4. **AI-generated defaults skew towards marketing-site aesthetics** (big
    headings, cards, gradients). That's right for type 1 and 10, but a poor fit
-   for 2, 3, 5 and 9.
+   for 2, 3, 5 and 9, and mixed for 12 (responsive, but not app-like).
+5. **Accessibility is a baseline for every type**, and weighs most for
+   public-facing apps (1, 4, 6, 7, 10, 12), where the audience can't be chosen
+   and legal obligations are most likely.
 
 ## Discussion prompts
 
@@ -357,3 +465,4 @@ conflict) and make everything undoable.
    any UX expertise?
 2. Which types are highest-risk for AI-generated UI?
 3. Is there a type missing that matters for our customers?
+4. Which of our public-facing apps were checked for accessibility, and how?

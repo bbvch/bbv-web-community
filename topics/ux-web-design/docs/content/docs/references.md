@@ -74,7 +74,17 @@ UX and web design, definitions, heuristics, methods. (Session section
   Swiss accessibility competence centre
 - [EU: European Accessibility Act and digital accessibility policy](https://digital-strategy.ec.europa.eu/en/policies/accessibility)
 
-**HMIs and regulated devices**
+**Web-based mobile apps (PWA, hybrid)**
+
+- [web.dev: Learn PWA](https://web.dev/learn/pwa)
+- [MDN: Progressive web apps](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)
+- [Capacitor](https://capacitorjs.com/): web app in a native shell (hybrid apps)
+- [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
+  and [Material Design 3](https://m3.material.io/): platform navigation and
+  touch conventions
+- [W3C WAI: Mobile accessibility](https://www.w3.org/WAI/standards-guidelines/mobile/)
+
+**HMIs, kiosk mode and regulated devices**
 
 - [IEC 62366-1: Medical devices, application of usability engineering](https://webstore.iec.ch/en/publication/21863)
 - ISA-101: Human-machine interfaces for process automation systems (ISA
@@ -92,8 +102,26 @@ UX and web design, definitions, heuristics, methods. (Session section
 - [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/): patterns
   for accessible widgets
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
-- [axe-core](https://github.com/dequelabs/axe-core): automated accessibility
-  testing
+- [W3C WAI: Mobile accessibility](https://www.w3.org/WAI/standards-guidelines/mobile/):
+  how WCAG applies to mobile web and hybrid apps
+
+**Automated accessibility tools**
+
+They find only part of the issues (typically the machine-checkable subset of
+WCAG). Add a keyboard and screen-reader pass.
+
+- [axe-core](https://github.com/dequelabs/axe-core): the open-source rules
+  engine behind most of the tools below
+- [axe DevTools](https://www.deque.com/axe/devtools/): browser extension from
+  Deque, built on axe-core
+- [`@axe-core/playwright`](https://github.com/dequelabs/axe-core-npm/tree/develop/packages/playwright)
+  and
+  [Playwright: Accessibility testing](https://playwright.dev/docs/accessibility-testing):
+  run axe in end-to-end tests and CI, also usable by agents
+- [Lighthouse accessibility audits](https://developer.chrome.com/docs/lighthouse/accessibility/scoring):
+  accessibility score in Chrome DevTools and CI, weighted by axe rules
+- [W3C WAI: Web accessibility evaluation tools list](https://www.w3.org/WAI/test-evaluate/tools/list/):
+  filterable list of further tools
 
 ## Performance
 
@@ -187,8 +215,11 @@ UX and web design, definitions, heuristics, methods. (Session section
 
 - [Playwright](https://playwright.dev/): browser automation and screenshots,
   also usable by agents
-- [axe-core](https://github.com/dequelabs/axe-core)
-- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview)
+- [axe-core](https://github.com/dequelabs/axe-core) and
+  [axe DevTools](https://www.deque.com/axe/devtools/): automated accessibility,
+  see [Accessibility](#accessibility)
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview):
+  performance, accessibility, SEO, best practices
 
 ## This repository
 

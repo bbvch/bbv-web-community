@@ -220,7 +220,7 @@ _not_ allowed to be customised.
 | Tool                                            | What it catches                                                                      |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
 | **axe-core / axe DevTools**                     | A subset of WCAG issues, automated                                                   |
-| **Lighthouse**                                  | Performance, accessibility, SEO, best practices                                      |
+| **Lighthouse**                                  | Performance, accessibility (axe rules), SEO, best practices                          |
 | **Playwright** (and the Playwright MCP)         | Screenshots at viewports, interaction tests, keyboard flows, giving an AI agent eyes |
 | **Browser DevTools**                            | Contrast, layout, emulate devices and throttling                                     |
 | **Screen readers** (VoiceOver, NVDA)            | What automated tools can't                                                           |
