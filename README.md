@@ -5,7 +5,9 @@ set up as a [Vite+](https://viteplus.dev) monorepo (pnpm workspace).
 
 ## Topics
 
-No topics yet. See [Adding a topic](#adding-a-topic).
+| Topic                                    | What                                                                               |
+| ---------------------------------------- | ---------------------------------------------------------------------------------- |
+| [`ux-web-design`](topics/ux-web-design/) | UX and web design with AI: Starlight site, Slidev deck, experiment and starter kit |
 
 ## Layout
 
@@ -24,6 +26,7 @@ the version pinned in `package.json`.
 
 ```bash
 vp install          # install dependencies
+vp run dev          # dev server of the UX & web design site
 vp check --fix      # format, lint, type-check (also runs as pre-commit hook)
 vp run build        # build every package
 vp run ready        # check and build
@@ -33,8 +36,8 @@ vp run ready        # check and build
 `vp run build`.
 
 Run a script of a single topic with `pnpm --filter <package> <script>`, for
-example `pnpm --filter <package> build`. Each topic's README lists its own
-commands.
+example `pnpm --filter ux-web-design build:all`. Each topic's README lists its
+own commands.
 
 ## Tooling
 
@@ -42,7 +45,7 @@ commands.
   configured in `vite.config.ts`. Generated or vendored paths are listed in
   `IGNORED` there.
 - One lockfile (`pnpm-lock.yaml`) for the workspace. Sub-projects with their own
-  lockfile, such as a slide deck inside a topic, are installed separately.
+  lockfile, such as the slide deck of `ux-web-design`, are installed separately.
 
 ## Adding a topic
 

@@ -2,7 +2,12 @@ import oxfmtConfig from '@froko/oxfmt-config'
 import oxlintConfig from '@froko/oxlint-config'
 import { defineConfig, mergeConfig } from 'vite-plus'
 
-const IGNORED: string[] = []
+const IGNORED = [
+  'topics/ux-web-design/experiment/starter/**',
+  'topics/ux-web-design/kit/**',
+  'topics/ux-web-design/slides/**',
+  'topics/ux-web-design/public/slides/**',
+]
 
 export default defineConfig({
   staged: {

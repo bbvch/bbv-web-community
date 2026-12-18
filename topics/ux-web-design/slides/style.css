@@ -1,0 +1,31 @@
+.slidev-layout {
+  @apply pt-18;
+
+  h2 {
+    @apply mt-8;
+  }
+}
+
+.slidev-layout table th,
+.slidev-layout table td {
+  @apply py-1;
+}
+
+.slidev-layout.default > ul,
+.slidev-layout.default > ol,
+.slidev-layout.default > p,
+.slidev-layout.default > blockquote {
+  font-size: 1.3rem;
+}
+
+.flow {
+  @apply flex items-stretch gap-2 my-6;
+}
+
+.flow > div {
+  @apply flex-1 rounded border border-gray-300 dark:border-gray-600 p-3 text-center text-base;
+}
+
+.flow > .arrow {
+  @apply flex-none border-0 p-0 self-center text-2xl opacity-50;
+}

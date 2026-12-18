@@ -7,15 +7,17 @@ community topic.
 - `topics/<name>/` is one topic and one workspace package (`pnpm-workspace.yaml`
   picks up `topics/*`). Topic-specific rules live in that folder's `AGENTS.md`.
   Read it before working in a topic.
+- Topics so far: `topics/ux-web-design/` (UX and web design with AI: Starlight
+  site, Slidev deck, experiment, starter kit).
 - Root tooling: `vite.config.ts` (format, lint, type-check, staged hook, task
   cache), `.nvmrc`, `pnpm-lock.yaml` (single lockfile for the workspace).
 - Formatting and linting use the shared `@froko/oxfmt-config` and
   `@froko/oxlint-config`. Paths that must not be formatted or linted (generated
   output, vendored files, separate sub-projects) go into `IGNORED` in
   `vite.config.ts`, with the full path from the repository root.
-- A sub-project with its own lockfile (such as a Slidev deck inside a topic) is
-  not part of the workspace. Install and build it explicitly from its topic's
-  scripts.
+- A sub-project with its own lockfile (such as the Slidev deck in
+  `topics/ux-web-design/slides/`) is not part of the workspace. Install and
+  build it explicitly from its topic's scripts.
 - Keep each fact in one place and link to it. Do not copy topic details into the
   root files.
 
@@ -29,9 +31,10 @@ Run them from the repository root.
 - `vp run build`: build every package (`vp run -r build`). `vp build` is Vite's
   built-in command and does not work at the root, because no package is a plain
   Vite app. Use `vp run build` instead.
+- `vp run dev`: dev server of the UX & web design site.
 - `vp run ready`: `vp check` plus a full build.
 - `pnpm --filter <package> <script>` runs a script of one topic, for example
-  `pnpm --filter <package> build`.
+  `pnpm --filter ux-web-design build:all`.
 
 ## Adding a topic
 

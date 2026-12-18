@@ -1,0 +1,23 @@
+{
+  "name": "ux-web-design",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "slides:install": "pnpm --dir slides install",
+    "slides:dev": "pnpm --dir slides dev",
+    "slides:build": "pnpm --dir slides exec slidev build --base ./ --out ../public/slides",
+    "slides:export": "pnpm --dir slides export --output ../ux-web-design-slides.pdf",
+    "build:all": "pnpm slides:build && pnpm build"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.3.6",
+    "sharp": "^0.35.3"
+  }
+}

@@ -1,0 +1,14 @@
+---
+title: 'Design spec given to condition B'
+description: 'The DESIGN.md for the fictional Alpenbrew Fleet Console, as given to the agent in condition B.'
+sidebar:
+  label: 'Design spec (DESIGN.md)'
+  order: 3
+---
+
+This is the file `experiment/design-spec.md`, rendered unchanged. It is copied into the run as `DESIGN.md`. It follows the [DESIGN.md format](https://github.com/google-labs-code/design.md) (alpha): YAML tokens in the front matter, rationale and rules as prose. Lint it with `pnpm dlx @google/design.md lint experiment/design-spec.md`.
+
+import { Code } from '@astrojs/starlight/components'
+import spec from '../../../../experiment/design-spec.md?raw'
+
+<Code code={spec} lang="markdown" title="experiment/design-spec.md" />

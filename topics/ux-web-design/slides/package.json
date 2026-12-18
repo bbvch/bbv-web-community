@@ -1,0 +1,22 @@
+{
+  "name": "ux-web-design-slides",
+  "author": "Patrick Ineichen",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "format": "prettier . --write",
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.12.0",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.28"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.58.2",
+    "prettier": "^3.8.1",
+    "prettier-plugin-slidev": "^1.0.5"
+  }
+}
