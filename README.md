@@ -8,6 +8,7 @@ set up as a [Vite+](https://viteplus.dev) monorepo (pnpm workspace).
 | Topic                                    | What                                                                               |
 | ---------------------------------------- | ---------------------------------------------------------------------------------- |
 | [`ux-web-design`](topics/ux-web-design/) | UX and web design with AI: Starlight site, Slidev deck, experiment and starter kit |
+| [`vite-plus`](topics/vite-plus/)         | Vite+, the unified toolchain for the web: Slidev deck                              |
 
 ## Layout
 

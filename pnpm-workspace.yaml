@@ -1,6 +1,10 @@
 packages:
   - topics/*
 
+allowBuilds:
+  # Browser for `slidev export`: install on demand with `pnpm exec playwright install chromium`
+  playwright-chromium: false
+
 catalogMode: prefer
 
 catalog:

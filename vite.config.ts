@@ -7,6 +7,8 @@ const IGNORED = [
   'topics/ux-web-design/kit/**',
   'topics/ux-web-design/slides/**',
   'topics/ux-web-design/public/slides/**',
+  'topics/vite-plus/slides.md',
+  'topics/vite-plus/pages/**',
 ]
 
 export default defineConfig({

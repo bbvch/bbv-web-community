@@ -8,7 +8,8 @@ community topic.
   picks up `topics/*`). Topic-specific rules live in that folder's `AGENTS.md`.
   Read it before working in a topic.
 - Topics so far: `topics/ux-web-design/` (UX and web design with AI: Starlight
-  site, Slidev deck, experiment, starter kit).
+  site, Slidev deck, experiment, starter kit), `topics/vite-plus/` (Vite+, the
+  unified toolchain for the web: Slidev deck).
 - Root tooling: `vite.config.ts` (format, lint, type-check, staged hook, task
   cache), `.nvmrc`, `pnpm-lock.yaml` (single lockfile for the workspace).
 - Formatting and linting use the shared `@froko/oxfmt-config` and

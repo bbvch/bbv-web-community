@@ -1,0 +1,4 @@
+node_modules
+dist
+vite-plus-slides.pdf
+.DS_Store
