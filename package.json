@@ -1,0 +1,26 @@
+{
+  "name": "bbv-web-community",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ready": "vp check && vp run -r build",
+    "build": "vp run -r build",
+    "prepare": "vp config"
+  },
+  "devDependencies": {
+    "@froko/oxfmt-config": "^3.3.0",
+    "@froko/oxlint-config": "^3.3.0",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
