@@ -39,13 +39,19 @@ discussion aid and our own judgement (opinion), not a measurement.
 | Dashboards                | 🔴             | Cards and KPI tiles instead of answers; poor data design    |
 | LOB applications          | 🔴             | UI mirrors data model, workflow efficiency ignored          |
 | E-commerce                | 🟡             | Looks good, but checkout and trust details are easy to miss |
-| HMIs                      | 🔴             | Wrong input model, wrong contrast and target sizes, safety  |
+| HMIs / kiosk mode         | 🔴             | Wrong input model, wrong contrast and target sizes, safety  |
 | Customer portals          | 🟡             | Functional, but vocabulary and status handling need work    |
 | Public-sector forms       | 🔴             | Accessibility and error handling                            |
 | AI-native apps            | 🟡             | Chat box by default, little transparency or control         |
 | Internal admin tools      | 🟢             | Component library and spec are sufficient                   |
 | Content / marketing sites | 🟡             | Sameness; content quality                                   |
 | Collaborative tools       | 🟡             | State handling and conflict cases                           |
+| Web-based mobile apps     | 🟡             | Responsive, but not app-like: navigation, offline, touch    |
+
+Accessibility is a risk in every row, and the highest one for public-facing
+types. AI-generated UI often passes a visual review and still fails keyboard and
+screen-reader use, so the 🟢 and 🟡 ratings above don't mean "skip the
+accessibility check".
 
 ## Recommended starting kit by maturity
 
@@ -108,7 +114,7 @@ room. Scenarios are fictional composites.
 - **Question:** How do we decide whether a new component belongs in the system
   or is a one-off?
 
-### Scenario 4: "Touch HMI on a medical device"
+### Scenario 4: "Touch HMI (kiosk mode) on a medical device"
 
 - **Type:** HMI (5). **Maturity:** varies, regulated. **Customer has:** often
   specialists, sometimes none for UI (A or D).

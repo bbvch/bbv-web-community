@@ -20,7 +20,7 @@ documentation that goes further.
 | ----------------------------- | ------ | ------- | --------------------------------------------------------------------- |
 | Opening, goals, agenda        | 5      | 3       | [Agenda](../agenda/)                                                  |
 | What are UX and web design?   | 5      | 5       | [01](../ux-vs-web-design/)                                            |
-| Types of web applications     | 5      | 8       | [02](../application-types/)                                           |
+| Types of web applications     | 6      | 8       | [02](../application-types/)                                           |
 | Maturity and customer context | 4      | 7       | [03](../maturity-levels/), [04](../scenario-matrix/)                  |
 | Exercise                      | 3      | 10      | [04](../scenario-matrix/)                                             |
 | Best practices, with AI       | 8      | 10      | [05](../best-practices/)                                              |
@@ -28,7 +28,7 @@ documentation that goes further.
 | The experiment                | 7      | 10      | [07](../the-experiment/)                                              |
 | UX documentation in a project | 3      | 3       | [08](../ux-docs-in-a-project/)                                        |
 | Wrap-up                       | 4      | 2       | [References](../../references/)                                       |
-| Appendix (backup)             | 6      | n/a     | All eleven application types, self-assessment, heuristics, hypotheses |
+| Appendix (backup)             | 6      | n/a     | All twelve application types, self-assessment, heuristics, hypotheses |
 
 Speaker notes with talk track and timing are in the presenter view.
 

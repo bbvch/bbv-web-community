@@ -48,9 +48,11 @@ After the session, attendees can:
 - **Opening question** (anonymous poll): "Who made the last UX decision in your
   project?" Options: UX designer, product owner, customer, developer, nobody
   noticed.
-- **Types:** you don't need to cover all eleven. Pick the three or four most
+- **Types:** you don't need to cover all twelve. Pick the three or four most
   relevant (suggested: dashboard, LOB, HMI, AI-native) and point to the rest in
-  the document.
+  the document. Say early that accessibility applies to every type and weighs
+  most for public-facing apps. If the audience builds mobile apps, add web-based
+  mobile apps (12).
 - **Maturity:** give everyone the eight-question self-assessment. Ask people to
   think of a customer, not themselves. Emphasise that no level is bad. What
   matters is matching the approach to the level.

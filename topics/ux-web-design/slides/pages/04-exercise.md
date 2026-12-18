@@ -20,7 +20,7 @@ Abschnitt 4, ca. 10 Minuten: 5 Minuten arbeiten, 5 Minuten Debrief.
 1. Dashboard for a machine vendor, no UX anywhere
 2. Component library exists, nobody knows how to use it
 3. Full design system, no designers left
-4. Touch HMI on a medical device
+4. Touch HMI (kiosk mode) on a medical device
 5. Marketing site, one week, no brand
 6. Public-sector portal
 7. "We want an AI assistant in the product"

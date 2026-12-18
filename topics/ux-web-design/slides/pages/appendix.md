@@ -12,23 +12,24 @@ Backup-Folien, nur bei Bedarf zeigen. Nicht Teil der 60 Minuten.
 
 ---
 
-# All eleven application types
+# All twelve application types
 
 <div class="text-xs">
 
-| #   | Type                          | Dominant concern                  |
-| --- | ----------------------------- | --------------------------------- |
-| 1   | Product / landing pages       | Speed, clarity, conversion        |
-| 2   | Data dashboards               | Information design, filtering     |
-| 3   | Line-of-business apps         | Workflow efficiency               |
-| 4   | E-commerce                    | Trust, conversion, checkout       |
-| 5   | HMIs (industrial, medical)    | Clarity, safety, accessibility    |
-| 6   | Customer portals              | Task completion, trust            |
-| 7   | Forms-heavy public services   | Accessibility, plain language     |
-| 8   | AI-native apps                | Trust, control, transparency      |
-| 9   | Internal admin tools          | Speed to build, clarity           |
-| 10  | Content and marketing sites   | Readability, SEO, brand           |
-| 11  | Collaborative real-time tools | Presence, sync, conflict handling |
+| #   | Type                          | Dominant concern                        |
+| --- | ----------------------------- | --------------------------------------- |
+| 1   | Product / landing pages       | Speed, clarity, conversion              |
+| 2   | Data dashboards               | Information design, filtering           |
+| 3   | Line-of-business apps         | Workflow efficiency                     |
+| 4   | E-commerce                    | Trust, conversion, checkout             |
+| 5   | HMIs / kiosk mode             | Clarity, safety, accessibility          |
+| 6   | Customer portals              | Task completion, trust                  |
+| 7   | Forms-heavy public services   | Accessibility, plain language           |
+| 8   | AI-native apps                | Trust, control, transparency            |
+| 9   | Internal admin tools          | Speed to build, clarity                 |
+| 10  | Content and marketing sites   | Readability, SEO, brand                 |
+| 11  | Collaborative real-time tools | Presence, sync, conflict handling       |
+| 12  | Web-based mobile apps         | Touch ergonomics, offline, platform fit |
 
 </div>
 
@@ -37,7 +38,8 @@ Backup-Folien, nur bei Bedarf zeigen. Nicht Teil der 60 Minuten.
 <!--
 Als Antwort auf «Welche Typen gibt es noch?».
 
-- Die ersten acht kennen wir aus der Hauptfolie. Zusätzlich: interne Admin-Tools (Tempo beim Bauen, Klarheit), Content- und Marketing-Sites (Lesbarkeit, SEO, Marke), kollaborative Echtzeit-Tools (Präsenz, Sync, Konfliktbehandlung).
+- Die ersten acht und die mobilen Web-Apps (12) kennen wir aus der Hauptfolie. Zusätzlich: interne Admin-Tools (Tempo beim Bauen, Klarheit), Content- und Marketing-Sites (Lesbarkeit, SEO, Marke), kollaborative Echtzeit-Tools (Präsenz, Sync, Konfliktbehandlung).
+- Accessibility gilt für alle Typen, am stärksten bei öffentlich zugänglichen.
 - Vollständige Beschreibung in der Doku (Abschnitt 02).
 -->
 

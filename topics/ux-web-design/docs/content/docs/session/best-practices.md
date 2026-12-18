@@ -228,9 +228,15 @@ Short reminders that tie back to [application types](../application-types/):
 - **LOB:** optimise for the tenth use, not the first. Keyboard, bulk actions,
   defaults.
 - **E-commerce:** the costs shown upfront, guest checkout, mobile forms.
-- **HMI:** large targets, no hover, colour never alone, consequence-aware
-  actions, test with the real device.
+- **HMI / kiosk mode:** large targets, no hover, colour never alone,
+  consequence-aware actions, a way out of every screen, test with the real
+  device.
 - **Public services:** plain language, accessibility, save-and-resume.
+- **Web-based mobile apps:** thumb reach, platform navigation, offline and error
+  states, test on real phones, VoiceOver and TalkBack.
+- **Every public-facing app:** accessibility is part of the definition of done
+  (keyboard path, contrast, labels, axe and Lighthouse, one manual screen-reader
+  pass).
 - **AI features:** control, transparency, recoverability.
 
 ## One-slide summary
